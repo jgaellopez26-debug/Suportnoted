@@ -1,0 +1,330 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Centro de ayuda oficial de Nudge. Aprende para qué sirve cada sección de la aplicación: Hoy, Enfoque, Progreso y Ajustes.">
+
+    <title>Centro de ayuda | Noted</title>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" type="image/png" href="icon-192.png">
+</head>
+
+<body>
+
+    <!-- Barra de navegación -->
+    <header>
+        <nav class="navbar">
+            <a href="#inicio" class="logo">
+                noted<span>.</span>
+            </a>
+        </nav>
+    </header>
+
+    <!-- Contenido principal -->
+    <main>
+
+        <!-- Inicio -->
+        <section id="inicio" class="hero">
+
+            <h2>¿En qué podemos ayudarte?</h2>
+
+            <p>
+                Descubre para qué sirve cada sección de Nudge
+                y aprende a aprovechar todas sus herramientas.
+            </p>
+
+            <!-- Buscador -->
+            <div class="buscador-contenedor">
+
+                <div class="buscador">
+                    <input
+                        type="search"
+                        id="buscar"
+                        placeholder="Buscar artículos de ayuda..."
+                        autocomplete="off"
+                    >
+
+                    <button type="button" id="botonBuscar">
+                        Buscar
+                    </button>
+                </div>
+
+                <div class="sugerencias" id="sugerencias">
+
+                    <p class="sugerencias-titulo">
+                        SECCIONES DE LA APP
+                    </p>
+
+                    <a href="#hoy">Hoy</a>
+                    <a href="#enfoque">Enfoque</a>
+                    <a href="#progreso">Progreso</a>
+                    <a href="#ajustes">Ajustes</a>
+
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Mensaje sin resultados -->
+        <p id="sinResultados" class="sin-resultados">
+            No encontramos resultados para tu búsqueda.
+        </p>
+
+        <!-- Categorías -->
+        <section id="categorias" class="categorias">
+
+            <div class="encabezado-seccion">
+                <h2>Explorar el centro de ayuda</h2>
+                <p>
+                    Elige la sección de la app sobre la que
+                    necesitas información.
+                </p>
+            </div>
+
+            <div class="categorias-grid">
+
+                <!-- Hoy -->
+                <a href="#hoy" class="categoria-card">
+                    <div class="categoria-icono">✓</div>
+                    <h3>Hoy</h3>
+                    <p>
+                        Agrega y organiza las tareas
+                        que tienes por hacer en tu día a día.
+                    </p>
+                    <span>Ver sección →</span>
+                </a>
+
+                <!-- Enfoque -->
+                <a href="#enfoque" class="categoria-card">
+                    <div class="categoria-icono">◎</div>
+                    <h3>Enfoque</h3>
+                    <p>
+                        Usa el temporizador para comprometerte
+                        a cumplir tus tareas.
+                    </p>
+                    <span>Ver sección →</span>
+                </a>
+
+                <!-- Progreso -->
+                <a href="#progreso" class="categoria-card">
+                    <div class="categoria-icono">📈</div>
+                    <h3>Progreso</h3>
+                    <p>
+                        Consulta tus tareas realizadas,
+                        tu tiempo enfocado y tu racha.
+                    </p>
+                    <span>Ver sección →</span>
+                </a>
+
+                <!-- Ajustes -->
+                <a href="#ajustes" class="categoria-card">
+                    <div class="categoria-icono">⚙</div>
+                    <h3>Ajustes</h3>
+                    <p>
+                        Administra tu cuenta: contraseña,
+                        sesión y tareas guardadas.
+                    </p>
+                    <span>Ver sección →</span>
+                </a>
+
+            </div>
+
+        </section>
+
+        <!-- Hoy -->
+        <section id="hoy" class="articulos">
+
+            <div class="encabezado-seccion">
+                <h2>Hoy</h2>
+                <p>
+                    El apartado para añadir las tareas
+                    que tienes por realizar en tu día a día.
+                </p>
+            </div>
+
+            <div class="articulos-lista">
+
+                <div class="articulo">
+                    <div>
+                        <h3>Agregar tus tareas</h3>
+                        <p>Añade las tareas que quieres cumplir en tu día a día.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Organizar por categorías</h3>
+                        <p>Separa tus tareas por tema: Trabajo, Estudio, Personal o Bienestar.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Fecha y hora límite</h3>
+                        <p>Ponle una fecha y una hora límite a tu tarea para poder realizarla a tiempo.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Pestaña “Todas”</h3>
+                        <p>Aquí se encuentran todas las tareas agregadas a la aplicación, de cualquier tipo.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Pestaña “Pendientes”</h3>
+                        <p>Tareas que ya agregaste pero que todavía no has marcado como realizadas.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Pestaña “Hechas”</h3>
+                        <p>Tareas que ya marcaste como realizadas.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Enfoque -->
+        <section id="enfoque" class="articulos">
+
+            <div class="encabezado-seccion">
+                <h2>Enfoque</h2>
+                <p>
+                    Creada para que te comprometas a cumplir
+                    las tareas que añadiste a Noted.
+                </p>
+            </div>
+
+            <div class="articulos-lista">
+
+                <div class="articulo">
+                    <div>
+                        <h3>¿Para qué sirve Enfoque?</h3>
+                        <p>Te ayuda a comprometerte con cumplir una tarea que ya agregaste a la app.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Temporizador de tiempo libre</h3>
+                        <p>Ajusta el tiempo a tu medida, según lo que creas que tardarás en realizar la tarea.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Ejemplo de uso</h3>
+                        <p>Si haces ejercicio durante 1 hora y ya tienes esa tarea en Noted, pones 1 hora en Enfoque para no perder el tiempo en otra cosa.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Progreso -->
+        <section id="progreso" class="articulos">
+
+            <div class="encabezado-seccion">
+                <h2>Progreso</h2>
+                <p>Lleva el control de todo lo que has logrado.</p>
+            </div>
+
+            <div class="articulos-lista">
+
+                <div class="articulo">
+                    <div>
+                        <h3>Tareas realizadas</h3>
+                        <p>Lleva el conteo de las tareas que completas por día, por semana y por mes.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Tiempo enfocado</h3>
+                        <p>Muestra el conteo del tiempo que has estado enfocado en tus tareas.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Racha</h3>
+                        <p>Lleva la cuenta de tu racha con tus tareas.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Mini calendario</h3>
+                        <p>En la parte inferior de la sección encontrarás un mini calendario.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+        <!-- Ajustes -->
+        <section id="ajustes" class="articulos">
+
+            <div class="encabezado-seccion">
+                <h2>Ajustes</h2>
+                <p>Administra tu cuenta y tus tareas guardadas.</p>
+            </div>
+
+            <div class="articulos-lista">
+
+                <div class="articulo">
+                    <div>
+                        <h3>Cambiar la contraseña</h3>
+                        <p>Cambia la contraseña de tu cuenta cuando lo necesites.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Cambiar de cuenta</h3>
+                        <p>Entra con otra cuenta distinta a la que estás usando.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Cerrar sesión</h3>
+                        <p>Sal de tu cuenta en este dispositivo.</p>
+                    </div>
+                </div>
+
+                <div class="articulo">
+                    <div>
+                        <h3>Borrar todas tus tareas</h3>
+                        <p>Elimina todas tus tareas de una sola vez.</p>
+                    </div>
+                </div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!-- Pie de página -->
+    <footer>
+        <p>© 2026 Noted. Todos los derechos reservados.</p>
+        <a href="#inicio">Volver arriba ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
